@@ -1,0 +1,69 @@
+{
+  "manifest": {
+    "version": "1.1",
+    "sourcingSystem": "Sample SIS",
+    "dataDescription": "Sample OneRoster export"
+  },
+  "metadata": {
+    "tenant": "demo-district"
+  },
+  "status": "active",
+  "orgs": [
+    {
+      "sourcedId": "org-1",
+      "status": "active",
+      "name": "Rutherford County Schools",
+      "type": "district"
+    }
+  ],
+  "users": [
+    {
+      "sourcedId": "user-1",
+      "status": "active",
+      "enabledUser": true,
+      "givenName": "Alex",
+      "familyName": "Teacher",
+      "role": "teacher",
+      "orgs": [
+        {
+          "href": "/ims/oneroster/v1p1/orgs/org-1",
+          "sourcedId": "org-1",
+          "type": "org"
+        }
+      ]
+    },
+    {
+      "sourcedId": "user-2",
+      "status": "active",
+      "enabledUser": true,
+      "givenName": "Sam",
+      "familyName": "Student",
+      "role": "student"
+    }
+  ],
+  "classes": [
+    {
+      "sourcedId": "class-1",
+      "status": "active",
+      "title": "Biology 101",
+      "classCode": "BIO-101"
+    }
+  ],
+  "enrollments": [
+    {
+      "sourcedId": "enrollment-1",
+      "status": "active",
+      "role": "student",
+      "user": {
+        "href": "/ims/oneroster/v1p1/users/user-2",
+        "sourcedId": "user-2",
+        "type": "user"
+      },
+      "class": {
+        "href": "/ims/oneroster/v1p1/classes/class-1",
+        "sourcedId": "class-1",
+        "type": "class"
+      }
+    }
+  ]
+}

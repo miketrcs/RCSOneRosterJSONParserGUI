@@ -1,0 +1,135 @@
+{
+  "accounts": [
+    {
+      "account_id": "org-1",
+      "name": "Rutherford County Schools",
+      "parent_account_id": "",
+      "status": "active",
+      "_original": {
+        "sourcedId": "org-1",
+        "status": "active",
+        "name": "Rutherford County Schools",
+        "type": "district"
+      }
+    }
+  ],
+  "admins": [],
+  "courses": [
+    {
+      "course_id": "course-1",
+      "short_name": "BIO-101",
+      "long_name": "Biology 101",
+      "status": "active",
+      "account_id": "org-1",
+      "_original": {
+        "sourcedId": "course-1",
+        "status": "active",
+        "title": "Biology 101"
+      }
+    }
+  ],
+  "enrollments": [
+    {
+      "user_id": "user-1",
+      "section_id": "section-1",
+      "role": "student",
+      "status": "active",
+      "_original": {
+        "sourcedId": "enrollment-1",
+        "status": "active",
+        "role": "student"
+      }
+    }
+  ],
+  "invalidCourses": [],
+  "invalidEnrollments": [],
+  "invalidSections": [],
+  "invalidUsers": [],
+  "observers": [],
+  "sections": [
+    {
+      "section_id": "section-1",
+      "course_id": "course-1",
+      "name": "Biology 101 - 1st Period",
+      "status": "active",
+      "_original": {
+        "sourcedId": "section-1",
+        "status": "active",
+        "title": "Biology 101 - 1st Period"
+      },
+      "_internal": {
+        "terms": [
+          {
+            "term_id": "term-1",
+            "name": "Fall Semester",
+            "status": "active",
+            "start_date": "2025-08-01",
+            "end_date": "2025-12-20",
+            "_original": {
+              "sourcedId": "term-1",
+              "status": "active",
+              "title": "Fall Semester"
+            }
+          }
+        ],
+        "school": {
+          "account_id": "org-1",
+          "name": "Rutherford County Schools",
+          "parent_account_id": "",
+          "status": "active",
+          "_original": {
+            "sourcedId": "org-1",
+            "status": "active",
+            "name": "Rutherford County Schools",
+            "type": "district"
+          }
+        },
+        "primaryTeachers": []
+      }
+    }
+  ],
+  "terms": [
+    {
+      "term_id": "term-1",
+      "name": "Fall Semester",
+      "status": "active",
+      "start_date": "2025-08-01",
+      "end_date": "2025-12-20",
+      "_original": {
+        "sourcedId": "term-1",
+        "status": "active",
+        "title": "Fall Semester"
+      }
+    }
+  ],
+  "users": [
+    {
+      "user_id": "user-1",
+      "login_id": "12345",
+      "first_name": "Sam",
+      "last_name": "Student",
+      "email": "sam.student@example.org",
+      "status": "active",
+      "_original": {
+        "sourcedId": "user-1",
+        "status": "active",
+        "identifier": "6783851427",
+        "userMasterIdentifier": "6783851427",
+        "username": "12345",
+        "givenName": "Sam",
+        "familyName": "Student",
+        "userIds": [
+          {
+            "identifier": "6783851427",
+            "type": "infiniteCampusStudent"
+          }
+        ],
+        "roles": [
+          {
+            "role": "student"
+          }
+        ]
+      }
+    }
+  ]
+}

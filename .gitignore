@@ -1,0 +1,13 @@
+.DS_Store
+**/.DS_Store
+/.build
+/Packages
+/dist/*.app
+/dist/*.pkg
+/dist/*.pkg.sha256
+/dist/*.zip
+xcuserdata/
+DerivedData/
+.swiftpm/configuration/registries.json
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.netrc
